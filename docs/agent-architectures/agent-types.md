@@ -4,6 +4,20 @@
 
 <br/>
 
+## Short Note
+
+AI agents become more capable as they gain memory, goals, preference measurement, and learning:
+
+- **Simple reflex:** Acts only on the current percept using IF–THEN rules.
+- **Model-based reflex:** Uses an internal world model to track unseen information.
+- **Goal-based:** Plans actions to reach a desired goal state.
+- **Utility-based:** Chooses the action with the highest expected utility, especially in uncertain situations.
+- **Learning-based:** Uses feedback to improve its performance over time.
+
+**Simple progression:** React → Remember → Aim → Evaluate → Improve
+
+<br/>
+
 ## Simple Reflex Agents
 
 ![Image](../../images/agent-arch-02.png)
@@ -174,3 +188,19 @@ This has 4 main elements
 - **Spam Filters**: They learn new spammer tactics over time based on user feedback (Critic = User clicking "Mark as Spam").
 
 - **Large Language Models (LLMs)**: Trained via Reinforcement Learning from Human Feedback (RLHF), adapting their generation weights based on what human critics score highly.
+
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+
+Basically,
+
+- `Simple Reflex Agent` reacts
+- `Model Based Agent` remember
+- `Goal Based Agent` aims
+- `Utility Based Agent` evaluates
+- `Learning Based Agent` improves
+
+![Image](../../images/agent-arch-09.png)
