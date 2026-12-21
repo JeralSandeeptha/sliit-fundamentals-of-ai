@@ -73,7 +73,7 @@
 
 Hueristic search algos:
 
-- [Best-First-Search](./bfs.md)
+- [Best-First-Search](./bestfs.md)
 - [A* Search](./a*-search.md)
 - [Greedy Best-First-Search](./greedy-bfs.md)
 
