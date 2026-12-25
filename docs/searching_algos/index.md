@@ -4,6 +4,10 @@ AI search algorithms are `Systematic problem-solving methods used by intelligent
 
 <br/>
 
+![Image](../../images/search-02.png)
+
+<br/>
+
 ## Why Searching Algos
 
 ![Image](../../images/search-vs-non-search.png)
@@ -49,3 +53,7 @@ There are 2 main types of Search Problems depend on the Era
 
 - Should have a `motion` / `state change`
 - Should be a `systamatic` / `step by step` approach
+
+<br/>
+
+Search Trees can't track the state. But Search Graphs can track the state (It remembers)
