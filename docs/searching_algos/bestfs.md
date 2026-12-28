@@ -1,5 +1,7 @@
 # Best First Search
 
+- Uses `Priority Queue`
+
 ![Image](../../images/bfs.png)
 
 ![Image](../../images/bfs-01.png)
